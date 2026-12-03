@@ -1,36 +1,133 @@
 <h1 align="center">Hi 👋, I'm Nirvika Vemula</h1>
-<h3 align="center">CSE Undergraduate | Aspiring Software Developer | Exploring Data Analytics & Full Stack Development</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=nirvika-25&label=Profile%20views&color=0e75b6&style=flat" alt="nirvika-25" /> </p>
+<h3 align="center">CSE Undergraduate '28 | Aspiring Software Developer | Exploring Data Analytics & Full Stack Development</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=nirvika-25" alt="nirvika-25" /></a> </p>
-
-- 🔭 I’m currently working on **Full Stack Development projects and exploring Data Analytics.**
-
-- 🌱 I’m currently learning **wed development**
-
-- 👯 I’m looking to collaborate on **Open-source projects, web development and beginner-friendly data analytics projects.**
-
-- 🤝 I’m looking for help with **Improving my problem-solving skills, mastering DSA and learning industry-level software development practices.**
-
-- 💬 Ask me about **Java, Python, HTML, CSS, JavaScript and Full Stack Development.**
-
-- 📫 How to reach me **vemulavenkatasrisainirvika@gmail.com**
-
-- 📄 Know about my experiences [Currently building my skills and gaining practical experience.](Currently building my skills and gaining practical experience.)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/vemula venkata sri sai nirvika" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="vemula venkata sri sai nirvika" height="30" width="40" /></a>
-<a href="https://instagram.com/nirvi_2510" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="nirvi_2510" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/nirvika25" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="nirvika25" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=nirvika-25&label=Profile%20Views&color=30363d&style=flat-square" alt="Profile Views" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=nirvika-25&show_icons=true&locale=en&layout=compact" alt="nirvika-25" /></p>
+## 👩‍💻 About Me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=nirvika-25&show_icons=true&locale=en" alt="nirvika-25" /></p>
+- 🎓 B.Tech Computer Science Engineering Student | 2028
+- 💻 Interested in Software Development and Full Stack Development
+- 📊 Exploring Data Analytics and data-driven solutions
+- 🌱 Currently learning Web Development and improving my programming skills
+- 👯 Open to collaborating on open-source and beginner-friendly projects
+- 🤝 Looking to improve my DSA and problem-solving skills
+- 🎯 Working towards internship and placement opportunities
+- 📍 Hyderabad, India
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=nirvika-25&" alt="nirvika-25" /></p>
+---
+
+## 💻 Languages and Technologies
+
+### Programming Languages
+
+<p align="left">
+  <img src="https://img.shields.io/badge/C-30363d?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-30363d?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-30363d?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-30363d?style=for-the-badge&logo=javascript&logoColor=white" />
+</p>
+
+### Frontend Development
+
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML5-30363d?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-30363d?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bootstrap-30363d?style=for-the-badge&logo=bootstrap&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-30363d?style=for-the-badge&logo=react&logoColor=white" />
+</p>
+
+### Backend Development
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Node.js-30363d?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express.js-30363d?style=for-the-badge&logo=express&logoColor=white" />
+</p>
+
+### Database
+
+<p align="left">
+  <img src="https://img.shields.io/badge/MongoDB-30363d?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Oracle-30363d?style=for-the-badge&logo=oracle&logoColor=white" />
+</p>
+
+### Tools and Technologies
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-30363d?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-30363d?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-30363d?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jenkins-30363d?style=for-the-badge&logo=jenkins&logoColor=white" />
+  <img src="https://img.shields.io/badge/Arduino-30363d?style=for-the-badge&logo=arduino&logoColor=white" />
+</p>
+
+---
+
+## 📚 Currently Learning
+
+- Java and Python Programming
+- Data Structures and Algorithms
+- Full Stack Web Development
+- Database Management Systems
+- Fundamentals of Data Analytics
+
+---
+
+## 🎯 My Goals
+
+- Strengthen programming fundamentals
+- Improve problem-solving and DSA skills
+- Build and publish real-world projects
+- Explore open-source contributions
+- Secure internship opportunities
+- Prepare for software development placements
+
+---
+
+## 🚀 Projects
+
+Currently working towards building and publishing my projects on GitHub. Stay tuned!
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=nirvika-25&show_icons=true&theme=github_dark&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nirvika-25&layout=compact&theme=github_dark&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nirvika-25&theme=github-dark-blue&hide_border=true" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/vemula-venkata-sri-sai-nirvika/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-30363d?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://instagram.com/nirvi_2510" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-30363d?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/nirvika25" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-30363d?style=for-the-badge&logo=leetcode&logoColor=white" />
+  </a>
+  <a href="mailto:vemulavenkatasrisainirvika@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-30363d?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>"Learning consistently. Building gradually. Growing every day."</i>
+</p>
+
+<h3 align="center">✨ Thanks for visiting my profile!</h3>
